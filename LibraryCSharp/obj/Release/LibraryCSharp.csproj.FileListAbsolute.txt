@@ -1,0 +1,6 @@
+C:\Users\wikto\source\repos\Temperatura\LibraryCSharp\bin\Release\LibraryCSharp.dll
+C:\Users\wikto\source\repos\Temperatura\LibraryCSharp\bin\Release\LibraryCSharp.pdb
+C:\Users\wikto\source\repos\Temperatura\LibraryCSharp\obj\Release\LibraryCSharp.csproj.AssemblyReference.cache
+C:\Users\wikto\source\repos\Temperatura\LibraryCSharp\obj\Release\LibraryCSharp.csproj.CoreCompileInputs.cache
+C:\Users\wikto\source\repos\Temperatura\LibraryCSharp\obj\Release\LibraryCSharp.dll
+C:\Users\wikto\source\repos\Temperatura\LibraryCSharp\obj\Release\LibraryCSharp.pdb

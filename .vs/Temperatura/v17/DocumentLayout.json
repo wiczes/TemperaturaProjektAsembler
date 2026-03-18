@@ -1,0 +1,91 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Temperatura\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{64D9A699-6D3C-48BC-9CD0-11C39C1AE4A6}|JAAsm\\JAAsm.vcxproj|E:\\Temperatura\\JAAsm\\JAAsm.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{64D9A699-6D3C-48BC-9CD0-11C39C1AE4A6}|JAAsm\\JAAsm.vcxproj|solutionrelative:JAAsm\\JAAsm.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CBEF002-786A-47EE-9162-A3A2A5B4C6C4}|LibraryCSharp\\LibraryCSharp.csproj|E:\\Temperatura\\librarycsharp\\temperaturecs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CBEF002-786A-47EE-9162-A3A2A5B4C6C4}|LibraryCSharp\\LibraryCSharp.csproj|solutionrelative:librarycsharp\\temperaturecs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C11875E4-B05B-4B76-AA3D-D36669D7E301}|Temperatura\\Temperatura.csproj|E:\\Temperatura\\temperatura\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C11875E4-B05B-4B76-AA3D-D36669D7E301}|Temperatura\\Temperatura.csproj|solutionrelative:temperatura\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C11875E4-B05B-4B76-AA3D-D36669D7E301}|Temperatura\\Temperatura.csproj|e:\\temperatura\\temperatura\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C11875E4-B05B-4B76-AA3D-D36669D7E301}|Temperatura\\Temperatura.csproj|solutionrelative:temperatura\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "E:\\Temperatura\\Temperatura\\Form1.cs",
+              "RelativeDocumentMoniker": "Temperatura\\Form1.cs",
+              "ToolTip": "E:\\Temperatura\\Temperatura\\Form1.cs",
+              "RelativeToolTip": "Temperatura\\Form1.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAMkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-31T22:52:25.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Projekt]",
+              "DocumentMoniker": "E:\\Temperatura\\Temperatura\\Form1.cs",
+              "RelativeDocumentMoniker": "Temperatura\\Form1.cs",
+              "ToolTip": "E:\\Temperatura\\Temperatura\\Form1.cs [Projekt]",
+              "RelativeToolTip": "Temperatura\\Form1.cs [Projekt]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-31T22:52:16.858Z",
+              "EditorCaption": " [Projekt]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TemperatureCS.cs",
+              "DocumentMoniker": "E:\\Temperatura\\LibraryCSharp\\TemperatureCS.cs",
+              "RelativeDocumentMoniker": "LibraryCSharp\\TemperatureCS.cs",
+              "ToolTip": "E:\\Temperatura\\LibraryCSharp\\TemperatureCS.cs",
+              "RelativeToolTip": "LibraryCSharp\\TemperatureCS.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-31T22:51:35.143Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "JAAsm.asm",
+              "DocumentMoniker": "E:\\Temperatura\\JAAsm\\JAAsm.asm",
+              "RelativeDocumentMoniker": "JAAsm\\JAAsm.asm",
+              "ToolTip": "E:\\Temperatura\\JAAsm\\JAAsm.asm",
+              "RelativeToolTip": "JAAsm\\JAAsm.asm",
+              "ViewState": "AQIAADAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-01-31T22:51:32.798Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
